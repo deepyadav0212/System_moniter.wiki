@@ -335,6 +335,3 @@ This enables proactive system monitoring rather than reactive monitoring.
 
 ---
 
-# Next Step
-
-👉 Analytics Dashboard

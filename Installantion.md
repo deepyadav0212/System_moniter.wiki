@@ -235,8 +235,3 @@ python main.py
 
 ---
 
-# Next Step
-
-Proceed to:
-
-👉 Database Design

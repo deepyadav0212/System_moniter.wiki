@@ -300,6 +300,3 @@ SQLite was selected because:
 
 ---
 
-# Next Step
-
-👉 AI Models

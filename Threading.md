@@ -323,6 +323,4 @@ Multi-threading is a critical part of the project architecture. It allows system
 
 ---
 
-# Next Step
-
-👉 Viva-Questions
+\

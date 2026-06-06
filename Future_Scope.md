@@ -344,19 +344,3 @@ Complete Intelligent Monitoring Platform
 The project establishes a strong foundation for intelligent system monitoring. Future enhancements such as cloud integration, deep learning, remote monitoring, and enterprise-level analytics can transform it into a comprehensive monitoring platform suitable for both personal and professional environments.
 
 ---
-
-# Wiki Complete ✅
-
-Pages Created:
-
-- Home
-- Architecture
-- Installation
-- Database
-- AI Models
-- Analytics Dashboard
-- Threading
-- Viva Questions
-- Future Scope
-
-The GitHub Wiki is now complete and professional.

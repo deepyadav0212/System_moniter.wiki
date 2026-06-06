@@ -475,6 +475,3 @@ The Analytics Dashboard acts as the intelligence layer of the project by combini
 
 ---
 
-# Next Step
-
-👉 Threading
